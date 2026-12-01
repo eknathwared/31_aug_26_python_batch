@@ -30,19 +30,25 @@
 
 
 
-def add():
-    n1=int(input("enter first number: "))
-    n2=int(input("enter second number: "))
-    n3=n1+n2
-    return n3,n2,n1
+# def add():
+#     n1=int(input("enter first number: "))
+#     n2=int(input("enter second number: "))
+#     n3=n1+n2
+#     return n3,n2,n1
 
-def add(a, b):
-    c = a + b
-    return c
+# def add(a, b):
+#     c = a + b
+#     return c
 
-x = int(input("Enter first number: "))
-y = int(input("Enter second number: "))
+# x = int(input("Enter first number: "))
+# y = int(input("Enter second number: "))
 
-result = add(x, y)
+# result = add(x, y)
 
-print("Addition is:", result)
+# print("Addition is:", result)
+
+
+
+name = input("Enter your name: ")
+print("Hello, " + name + "!")
+
